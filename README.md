@@ -1,4 +1,4 @@
-# Azure Fondamental - Azure VM - Demo2 : Terraform IaC Project for Ubuntu VM + Node Web Extension + Application Gateway
+# Azure Fundamentals - Azure VM - Demo2 : Terraform IaC Project for Ubuntu VM + Node Web Extension + Application Gateway
 
 This Terraform project deploys:
 

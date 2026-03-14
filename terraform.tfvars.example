@@ -1,7 +1,7 @@
 # Copy this file to terraform.tfvars and update values as needed.
 
-location            = "swedencentral"
-resource_group_name = "RG-DEMO2-Terraform-Infra-Swedencentral"
+location            = "xxxxx"
+resource_group_name = "xxxxx"
 subscription_id     = "00000000-0000-0000-0000-000000000000"
 
 vnet_name                = "vnet-demo2"
@@ -32,8 +32,8 @@ bastion_subnet_cidr = "10.20.0.0/26"
 vm_subnet_cidr     = "10.20.1.0/24"
 appgw_subnet_cidr   = "10.20.3.0/24"
 
-admin_username = "azureuser"
-admin_password = "ChangeThis!12345"
+admin_username = "xxxxx"
+admin_password = "xxxxx"
 vm_size        = "Standard_B2s"
 vm_private_ip  = "10.20.1.4"
 
