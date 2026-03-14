@@ -1,0 +1,7 @@
+# Copy this file to backend.hcl and update values as needed.
+
+resource_group_name  = "terraform-state"
+storage_account_name = "tfstoragetraininglm12"
+container_name       = "terraform-state-demo-vm"
+key                  = "demo2/infra.terraform.tfstate"
+use_azuread_auth     = true

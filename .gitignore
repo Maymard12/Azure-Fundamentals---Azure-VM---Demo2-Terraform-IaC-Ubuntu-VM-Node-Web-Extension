@@ -1,0 +1,19 @@
+# Terraform working directory and state
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# CLI plan output
+*.tfplan
+
+# Local sensitive configuration
+terraform.tfvars
+*.auto.tfvars
+backend.hcl
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

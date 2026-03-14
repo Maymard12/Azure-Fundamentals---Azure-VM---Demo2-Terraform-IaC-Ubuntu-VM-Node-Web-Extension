@@ -1,0 +1,43 @@
+# Copy this file to terraform.tfvars and update values as needed.
+
+location            = "swedencentral"
+resource_group_name = "RG-DEMO2-Terraform-Infra-Swedencentral"
+subscription_id     = "00000000-0000-0000-0000-000000000000"
+
+vnet_name                = "vnet-demo2"
+vm_subnet_name           = "vm-subnet-demo2"
+bastion_subnet_name      = "AzureBastionSubnet"
+appgw_subnet_name        = "appgw-subnet-demo2"
+vm_name                  = "vm-ubuntu-front-demo2"
+nic_name                 = "vm-ubuntu-front-nic-demo2"
+bastion_name             = "bastion-demo2"
+bastion_public_ip_name   = "pip-bastion-demo2"
+appgw_name               = "appgw-demo2"
+appgw_public_ip_name     = "appgw-pip-demo2"
+nat_gateway_name         = "natgw-demo2"
+nat_gateway_public_ip_name = "natgw-pip-demo2"
+vm_extension_name        = "install-node-nginx"
+vm_app_install_script_variant = "enhanced"
+appgw_gateway_ip_config_name = "appgw-ip-config-demo2"
+appgw_frontend_ip_config_name = "appgw-frontend-ip-demo2"
+appgw_frontend_port_name = "frontend-port-80"
+appgw_backend_pool_name  = "backendpool"
+appgw_http_setting_name  = "http-setting"
+appgw_http_listener_name = "listener-http"
+appgw_routing_rule_name  = "rule-http"
+nat_gateway_idle_timeout_in_minutes = 10
+
+vnet_address_space = ["10.20.0.0/16"]
+bastion_subnet_cidr = "10.20.0.0/26"
+vm_subnet_cidr     = "10.20.1.0/24"
+appgw_subnet_cidr   = "10.20.3.0/24"
+
+admin_username = "azureuser"
+admin_password = "ChangeThis!12345"
+vm_size        = "Standard_B2s"
+vm_private_ip  = "10.20.1.4"
+
+tags = {
+  environment = "demo2"
+  project     = "ubuntu-vm-appgw"
+}
